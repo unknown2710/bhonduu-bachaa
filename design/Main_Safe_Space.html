@@ -1,0 +1,415 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Main Safe Space — Bhonduu Bachaa</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="67b062ff6267c9f9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-cream': '#FDFBF7',
+        'warm-beige': '#F5EBE0',
+        'blush-pink': '#F6D6D6',
+        'terracotta-rose': '#D4A39D',
+        'warm-brown': '#4A3B32',
+        'warm-brown-muted': '#6C5B51',
+        'rose-hover': '#C28E88',
+        'rose-tint': '#FFEDEA',
+        'beige-border': '#EBE1D6',
+        'blush-border': '#DEBFBF',
+        'light-surface': '#FDFBF7',
+        'light-on-surface': '#4A3B32',
+        'light-on-surface-variant': '#6C5B51',
+        'light-surface-container': '#F5EBE0',
+        'light-surface-container-high': '#F6D6D6',
+        'light-primary': '#D4A39D',
+        'light-on-primary': '#4A3B32',
+        'light-outline': '#A18D82',
+        'light-outline-variant': '#EBE1D6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'card': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Quicksand"', 'sans-serif'],
+        'headline': ['"Quicksand"', 'sans-serif'],
+        'title': ['"Quicksand"', 'sans-serif'],
+        'body': ['"Quicksand"', 'sans-serif'],
+        'label': ['"Quicksand"', 'sans-serif'],
+        'handwritten': ['"Caveat"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['26px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'handwritten-lg': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'handwritten-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-warm-cream text-warm-brown font-body antialiased selection:bg-blush-pink selection:text-warm-brown">
+  <div class="min-h-screen w-full flex justify-center bg-warm-cream">
+    <main class="relative overflow-hidden w-full max-w-sm min-h-screen px-page-margin py-gutter-lg flex flex-col justify-between gap-gutter-md">
+      <!-- Faint Background Scrapbook Doodles -->
+      <div class="pointer-events-none select-none absolute inset-0 overflow-hidden" aria-hidden="true">
+        <svg class="absolute top-3 left-3 opacity-40" width="26" height="26" viewBox="0 0 32 32" fill="none">
+          <circle cx="16" cy="9" r="3.2" fill="#F6D6D6" stroke="#D4A39D" stroke-width="1.2"></circle>
+          <circle cx="16" cy="23" r="3.2" fill="#F6D6D6" stroke="#D4A39D" stroke-width="1.2"></circle>
+          <circle cx="9" cy="16" r="3.2" fill="#F6D6D6" stroke="#D4A39D" stroke-width="1.2"></circle>
+          <circle cx="23" cy="16" r="3.2" fill="#F6D6D6" stroke="#D4A39D" stroke-width="1.2"></circle>
+          <circle cx="16" cy="16" r="2.6" fill="#F5EBE0" stroke="#4A3B32" stroke-width="1.1"></circle>
+        </svg>
+        <svg class="absolute top-40 right-2 opacity-40" width="24" height="24" viewBox="0 0 24 24" fill="none">
+          <path d="M12 2L13.5 8.5L20 10L13.5 11.5L12 18L10.5 11.5L4 10L10.5 8.5L12 2Z" fill="#D4A39D"></path>
+        </svg>
+        <svg class="absolute bottom-24 left-2 opacity-40" width="30" height="22" viewBox="0 0 34 24" fill="none">
+          <path d="M8 19H26C28.8 19 31 17 31 14.5C31 12.2 29.3 10.4 27 10.1C26.2 7.2 23.6 5.2 20.5 5.2C17.1 5.2 14.3 7.5 13.8 10.7C13.2 10.5 12.6 10.4 12 10.4C9.2 10.4 7 12.6 7 15.4C7 17.4 7.4 19 8 19Z" fill="#F5EBE0" stroke="#D4A39D" stroke-width="1.2"></path>
+        </svg>
+        <svg class="absolute bottom-14 right-3 opacity-45" width="22" height="22" viewBox="0 0 22 22" fill="none">
+          <path d="M11 18C11 18 4 13.2 4 8C4 5.5 5.9 3.8 8.1 3.8C9.5 3.8 10.5 4.5 11 5.5C11.5 4.5 12.5 3.8 13.9 3.8C16.1 3.8 18 5.5 18 8C18 13.2 11 18 11 18Z" fill="#F6D6D6" stroke="#D4A39D" stroke-width="1.2"></path>
+        </svg>
+      </div>
+
+      <!-- Cozy Header, Ribbon Badges & Peeking Teddy -->
+      <header class="relative z-10 flex flex-col items-start gap-gutter-sm pt-gutter-xs">
+        <div class="w-full flex flex-wrap items-center justify-between gap-gutter-sm">
+          <div class="flex flex-wrap items-center gap-gutter-xs">
+            <button type="button" data-note-key="new-year" data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-blush-pink border border-blush-border text-warm-brown shadow-sm hover:bg-rose-tint active:scale-95 transition-transform duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-warm-brown">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">New Year 2027 🤍✨</span>
+            </button>
+
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-warm-beige border border-beige-border text-warm-brown-muted shadow-sm">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">365 days of us 💗</span>
+            </span>
+          </div>
+
+          <!-- Tiny Peeking Teddy Bear Doodle -->
+          <div class="shrink-0" aria-hidden="true">
+            <svg width="42" height="36" viewBox="0 0 42 36" fill="none">
+              <circle cx="11" cy="11" r="4.5" fill="#F5EBE0" stroke="#4A3B32" stroke-width="1.6"></circle>
+              <circle cx="11" cy="11" r="2" fill="#F6D6D6"></circle>
+              <circle cx="31" cy="11" r="4.5" fill="#F5EBE0" stroke="#4A3B32" stroke-width="1.6"></circle>
+              <circle cx="31" cy="11" r="2" fill="#F6D6D6"></circle>
+              <path d="M8 31C8 21 13 13 21 13C29 13 34 21 34 31" fill="#F5EBE0" stroke="#4A3B32" stroke-width="1.6" stroke-linecap="round"></path>
+              <circle cx="16.5" cy="22" r="1.4" fill="#4A3B32"></circle>
+              <circle cx="25.5" cy="22" r="1.4" fill="#4A3B32"></circle>
+              <ellipse cx="21" cy="25" rx="2" ry="1.4" fill="#4A3B32"></ellipse>
+              <circle cx="13.5" cy="25" r="2" fill="#F6D6D6"></circle>
+              <circle cx="28.5" cy="25" r="2" fill="#F6D6D6"></circle>
+              <ellipse cx="13" cy="31" rx="3.5" ry="2.5" fill="#F5EBE0" stroke="#4A3B32" stroke-width="1.5"></ellipse>
+              <ellipse cx="29" cy="31" rx="3.5" ry="2.5" fill="#F5EBE0" stroke="#4A3B32" stroke-width="1.5"></ellipse>
+            </svg>
+          </div>
+        </div>
+
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-warm-brown text-balance">Hi Bubuu, how are you feeling right now?</h1>
+      </header>
+
+      <!-- 2x3 Mood Cards Grid -->
+      <section aria-label="Mood notes" class="relative z-10 grid grid-cols-2 gap-gutter-md items-stretch">
+        <!-- 1: Warm Beige — Bear holding a heart -->
+        <button type="button" data-note-key="missing" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="h-full min-h-36 p-gutter-md rounded-card bg-warm-beige border border-beige-border shadow-sm flex flex-col justify-between items-start text-left gap-gutter-sm hover:shadow-md active:scale-95 transition-transform duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-warm-brown">
+          <div class="w-full flex items-start justify-between gap-gutter-xs">
+            <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <circle cx="10" cy="9" r="3.5" fill="#FDFBF7" stroke="#4A3B32" stroke-width="1.5"></circle>
+              <circle cx="26" cy="9" r="3.5" fill="#FDFBF7" stroke="#4A3B32" stroke-width="1.5"></circle>
+              <circle cx="18" cy="17" r="10" fill="#FDFBF7" stroke="#4A3B32" stroke-width="1.5"></circle>
+              <circle cx="14.5" cy="16" r="1.2" fill="#4A3B32"></circle>
+              <circle cx="21.5" cy="16" r="1.2" fill="#4A3B32"></circle>
+              <ellipse cx="18" cy="18.5" rx="1.6" ry="1.1" fill="#4A3B32"></ellipse>
+              <path d="M18 32C18 32 11 27.5 11 23.2C11 21.2 12.5 19.8 14.3 19.8C15.6 19.8 16.9 20.6 18 21.9C19.1 20.6 20.4 19.8 21.7 19.8C23.5 19.8 25 21.2 25 23.2C25 27.5 18 32 18 32Z" fill="#D4A39D" stroke="#4A3B32" stroke-width="1.4"></path>
+            </svg>
+          </div>
+          <div class="w-full min-w-0 flex flex-col gap-gutter-xs">
+            <h2 class="w-full min-w-0 font-headline text-title-md text-warm-brown text-balance" data-design-text-token="title-md">Missing me? 🥺💗</h2>
+            <span class="font-handwritten text-handwritten-md text-warm-brown-muted" data-design-text-token="handwritten-md">Aww meri betuu... open note</span>
+          </div>
+        </button>
+
+        <!-- 2: Blush Pink — Bear wrapped in a blanket -->
+        <button type="button" data-note-key="overthinking" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="h-full min-h-36 p-gutter-md rounded-card bg-blush-pink border border-blush-border shadow-sm flex flex-col justify-between items-start text-left gap-gutter-sm hover:shadow-md active:scale-95 transition-transform duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-warm-brown">
+          <div class="w-full flex items-start justify-between gap-gutter-xs">
+            <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <circle cx="11" cy="9" r="3.5" fill="#F5EBE0" stroke="#4A3B32" stroke-width="1.5"></circle>
+              <circle cx="25" cy="9" r="3.5" fill="#F5EBE0" stroke="#4A3B32" stroke-width="1.5"></circle>
+              <circle cx="18" cy="16" r="9.5" fill="#F5EBE0" stroke="#4A3B32" stroke-width="1.5"></circle>
+              <circle cx="15" cy="15" r="1.2" fill="#4A3B32"></circle>
+              <circle cx="21" cy="15" r="1.2" fill="#4A3B32"></circle>
+              <ellipse cx="18" cy="17.5" rx="1.5" ry="1" fill="#4A3B32"></ellipse>
+              <path d="M7 26C7 22 11 20 18 20C25 20 29 22 29 26V31C29 32.5 27.5 33 25.5 33H10.5C8.5 33 7 32.5 7 31V26Z" fill="#D4A39D" stroke="#4A3B32" stroke-width="1.5"></path>
+              <path d="M10 25.5C13 27 23 27 26 25.5" stroke="#FDFBF7" stroke-width="1.3" stroke-linecap="round"></path>
+            </svg>
+          </div>
+          <div class="w-full min-w-0 flex flex-col gap-gutter-xs">
+            <h2 class="w-full min-w-0 font-headline text-title-md text-warm-brown text-balance" data-design-text-token="title-md">Overthinking ho rahi hai? 🧸</h2>
+            <span class="font-handwritten text-handwritten-md text-warm-brown-muted" data-design-text-token="handwritten-md">Calm your mind... open note</span>
+          </div>
+        </button>
+
+        <!-- 3: Blush Pink — Pouty angry bear -->
+        <button type="button" data-note-key="angry" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="h-full min-h-36 p-gutter-md rounded-card bg-blush-pink border border-blush-border shadow-sm flex flex-col justify-between items-start text-left gap-gutter-sm hover:shadow-md active:scale-95 transition-transform duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-warm-brown">
+          <div class="w-full flex items-start justify-between gap-gutter-xs">
+            <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <circle cx="10" cy="10" r="3.5" fill="#F5EBE0" stroke="#4A3B32" stroke-width="1.5"></circle>
+              <circle cx="26" cy="10" r="3.5" fill="#F5EBE0" stroke="#4A3B32" stroke-width="1.5"></circle>
+              <circle cx="18" cy="20" r="10.5" fill="#F5EBE0" stroke="#4A3B32" stroke-width="1.5"></circle>
+              <path d="M12.5 16L16 17.5" stroke="#4A3B32" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M23.5 16L20 17.5" stroke="#4A3B32" stroke-width="1.5" stroke-linecap="round"></path>
+              <circle cx="14.5" cy="19" r="1.2" fill="#4A3B32"></circle>
+              <circle cx="21.5" cy="19" r="1.2" fill="#4A3B32"></circle>
+              <circle cx="12" cy="22" r="2.2" fill="#D4A39D" opacity="0.7"></circle>
+              <circle cx="24" cy="22" r="2.2" fill="#D4A39D" opacity="0.7"></circle>
+              <path d="M15.5 24.5C16.5 23.2 19.5 23.2 20.5 24.5" stroke="#4A3B32" stroke-width="1.5" stroke-linecap="round"></path>
+            </svg>
+          </div>
+          <div class="w-full min-w-0 flex flex-col gap-gutter-xs">
+            <h2 class="w-full min-w-0 font-headline text-title-md text-warm-brown text-balance" data-design-text-token="title-md">Gussa aa raha hai? 😭</h2>
+            <span class="font-handwritten text-handwritten-md text-warm-brown-muted" data-design-text-token="handwritten-md">Angry bird! open note</span>
+          </div>
+        </button>
+
+        <!-- 4: Warm Beige — Playful waving bear -->
+        <button type="button" data-note-key="bored" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="h-full min-h-36 p-gutter-md rounded-card bg-warm-beige border border-beige-border shadow-sm flex flex-col justify-between items-start text-left gap-gutter-sm hover:shadow-md active:scale-95 transition-transform duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-warm-brown">
+          <div class="w-full flex items-start justify-between gap-gutter-xs">
+            <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <circle cx="10" cy="10" r="3.5" fill="#FDFBF7" stroke="#4A3B32" stroke-width="1.5"></circle>
+              <circle cx="25" cy="10" r="3.5" fill="#FDFBF7" stroke="#4A3B32" stroke-width="1.5"></circle>
+              <circle cx="17.5" cy="19.5" r="10" fill="#FDFBF7" stroke="#4A3B32" stroke-width="1.5"></circle>
+              <circle cx="14" cy="18.5" r="1.2" fill="#4A3B32"></circle>
+              <circle cx="21" cy="18.5" r="1.2" fill="#4A3B32"></circle>
+              <path d="M15 22.5C16.2 24 18.8 24 20 22.5" stroke="#4A3B32" stroke-width="1.5" stroke-linecap="round"></path>
+              <ellipse cx="30" cy="17" rx="3.2" ry="4.5" transform="rotate(20 30 17)" fill="#F6D6D6" stroke="#4A3B32" stroke-width="1.4"></ellipse>
+              <path d="M31 9L32 11L34 12L32 13L31 15L30 13L28 12L30 11L31 9Z" fill="#D4A39D"></path>
+            </svg>
+          </div>
+          <div class="w-full min-w-0 flex flex-col gap-gutter-xs">
+            <h2 class="w-full min-w-0 font-headline text-title-md text-warm-brown text-balance" data-design-text-token="title-md">Bore ho rahi hu? 🤭</h2>
+            <span class="font-handwritten text-handwritten-md text-warm-brown-muted" data-design-text-token="handwritten-md">Let&#39;s play... open note</span>
+          </div>
+        </button>
+
+        <!-- 5: Warm Beige — Two bears hugging -->
+        <button type="button" data-note-key="sad" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="h-full min-h-36 p-gutter-md rounded-card bg-warm-beige border border-beige-border shadow-sm flex flex-col justify-between items-start text-left gap-gutter-sm hover:shadow-md active:scale-95 transition-transform duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-warm-brown">
+          <div class="w-full flex items-start justify-between gap-gutter-xs">
+            <svg width="42" height="36" viewBox="0 0 42 36" fill="none" aria-hidden="true">
+              <circle cx="9" cy="11" r="3" fill="#FDFBF7" stroke="#4A3B32" stroke-width="1.4"></circle>
+              <circle cx="15" cy="19" r="8" fill="#FDFBF7" stroke="#4A3B32" stroke-width="1.4"></circle>
+              <circle cx="33" cy="11" r="3" fill="#F6D6D6" stroke="#4A3B32" stroke-width="1.4"></circle>
+              <circle cx="27" cy="19" r="8" fill="#F6D6D6" stroke="#4A3B32" stroke-width="1.4"></circle>
+              <circle cx="13" cy="18" r="1.1" fill="#4A3B32"></circle>
+              <circle cx="29" cy="18" r="1.1" fill="#4A3B32"></circle>
+              <path d="M21 12C21 12 17.5 9.5 17.5 7.2C17.5 6 18.4 5.2 19.4 5.2C20.1 5.2 20.7 5.7 21 6.3C21.3 5.7 21.9 5.2 22.6 5.2C23.6 5.2 24.5 6 24.5 7.2C24.5 9.5 21 12 21 12Z" fill="#D4A39D"></path>
+              <ellipse cx="21" cy="24" rx="5" ry="3" fill="#D4A39D" stroke="#4A3B32" stroke-width="1.3"></ellipse>
+            </svg>
+          </div>
+          <div class="w-full min-w-0 flex flex-col gap-gutter-xs">
+            <h2 class="w-full min-w-0 font-headline text-title-md text-warm-brown text-balance" data-design-text-token="title-md">Need a Hug / Sad feel ho raha hai 🫂</h2>
+            <span class="font-handwritten text-handwritten-md text-warm-brown-muted" data-design-text-token="handwritten-md">I am always here... open note</span>
+          </div>
+        </button>
+
+        <!-- 6: Blush Pink — Bear sleeping under a crescent moon -->
+        <button type="button" data-note-key="latenight" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="h-full min-h-36 p-gutter-md rounded-card bg-blush-pink border border-blush-border shadow-sm flex flex-col justify-between items-start text-left gap-gutter-sm hover:shadow-md active:scale-95 transition-transform duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-warm-brown">
+          <div class="w-full flex items-start justify-between gap-gutter-xs">
+            <svg width="38" height="36" viewBox="0 0 38 36" fill="none" aria-hidden="true">
+              <path d="M29 5C25.8 5.4 23.5 8.1 23.5 11.4C23.5 14.9 26.3 17.7 29.8 17.7C31.2 17.7 32.5 17.2 33.5 16.4C32.4 18.6 30.1 20 27.5 20C23.9 20 21 17.1 21 13.5C21 9.6 24.4 5.5 29 5Z" fill="#FDFBF7" stroke="#4A3B32" stroke-width="1.3"></path>
+              <circle cx="9" cy="15" r="3" fill="#F5EBE0" stroke="#4A3B32" stroke-width="1.4"></circle>
+              <circle cx="21" cy="15" r="3" fill="#F5EBE0" stroke="#4A3B32" stroke-width="1.4"></circle>
+              <circle cx="15" cy="23" r="9" fill="#F5EBE0" stroke="#4A3B32" stroke-width="1.4"></circle>
+              <path d="M11 22.5C11.8 23.3 12.8 23.3 13.5 22.5" stroke="#4A3B32" stroke-width="1.3" stroke-linecap="round"></path>
+              <path d="M16.5 22.5C17.3 23.3 18.3 23.3 19 22.5" stroke="#4A3B32" stroke-width="1.3" stroke-linecap="round"></path>
+              <ellipse cx="15" cy="25" rx="1.4" ry="1" fill="#4A3B32"></ellipse>
+            </svg>
+          </div>
+          <div class="w-full min-w-0 flex flex-col gap-gutter-xs">
+            <h2 class="w-full min-w-0 font-headline text-title-md text-warm-brown text-balance" data-design-text-token="title-md">Late Night Thoughts 🌙</h2>
+            <span class="font-handwritten text-handwritten-md text-warm-brown-muted" data-design-text-token="handwritten-md">For late nights... open note</span>
+          </div>
+        </button>
+      </section>
+
+      <!-- Full-Width Emergency Hug Pill Button with Floating Sparkles & Hearts -->
+      <div class="relative z-10 w-full pt-gutter-xs flex flex-col items-center gap-gutter-md">
+        <div class="relative w-full">
+          <svg class="pointer-events-none absolute -top-3 left-4 opacity-80" width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M9 1L10.4 6.6L16 8L10.4 9.4L9 15L7.6 9.4L2 8L7.6 6.6L9 1Z" fill="#D4A39D"></path>
+          </svg>
+          <svg class="pointer-events-none absolute -top-2 right-5 opacity-80" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M8 13.5C8 13.5 2 9.4 2 5.2C2 3.3 3.4 2 5.2 2C6.4 2 7.4 2.6 8 3.6C8.6 2.6 9.6 2 10.8 2C12.6 2 14 3.3 14 5.2C14 9.4 8 13.5 8 13.5Z" fill="#F6D6D6" stroke="#D4A39D" stroke-width="1.2"></path>
+          </svg>
+          <button type="button" data-note-key="emergency" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-terracotta-rose text-warm-brown font-label text-label-lg shadow-sm hover:bg-rose-hover active:scale-95 transition-transform duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-warm-brown">
+            <span data-design-text-token="label-lg">Emergency Hug 🫂💖</span>
+          </button>
+        </div>
+
+        <footer class="text-center pb-gutter-xs">
+          <p class="font-handwritten text-handwritten-md text-warm-brown-muted" data-design-text-token="handwritten-md">
+            Made with all my pyaar by Bittu • Always yours 🫶🏻
+          </p>
+        </footer>
+      </div>
+    </main>
+  </div>
+
+  <!-- Interactive Paper-Note Modal -->
+  <dialog id="letter-dialog" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="letter-title" aria-describedby="letter-body" class="w-[calc(100%-32px)] max-w-sm rounded-card bg-warm-cream border border-beige-border p-gutter-lg shadow-xl text-warm-brown backdrop:bg-warm-brown/30">
+    <header class="flex items-start justify-between gap-gutter-md pb-gutter-md border-b border-beige-border">
+      <h2 id="letter-title" class="font-headline text-headline-md text-warm-brown" data-design-text-token="headline-md"></h2>
+    </header>
+
+    <div id="letter-body" class="py-gutter-lg flex flex-col gap-gutter-md max-h-96 overflow-y-auto"></div>
+
+    <footer class="pt-gutter-md border-t border-beige-border flex justify-center">
+      <button id="letter-close" type="button" class="w-full inline-flex items-center justify-center px-gutter-xl py-gutter-md rounded-full bg-terracotta-rose text-warm-brown font-label text-label-lg shadow-sm hover:bg-rose-hover active:scale-95 transition-transform duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-warm-brown">
+        <span data-design-text-token="label-lg">Close</span>
+      </button>
+    </footer>
+  </dialog>
+
+  <script>
+    (function () {
+      var notes = {
+        'new-year': {
+          title: 'New Year 2027 🤍',
+          paragraphs: [
+            'Happy New Year 2027, meri pyaari Bhonduu Bachaa! Naya saal shuru ho raha hai aur meri sabse pehli dua sirf tumhari smile aur tumhari sukoon ke liye hai.',
+            'Pichle saal ki har chhoti si hassi, har late-night baat aur har silly moment mere liye ek treasure hai. Chahe din kaisa bhi ho, tumhara saath sab kuch easy aur warm bana deta hai.',
+            'Is naye saal mein bhi main hamesha tumhara safe corner ban kar rahunga—har khushi mein, har thakan mein, aur har chhoti si zid mein. I love you endless, Bubuu.'
+          ]
+        },
+        'missing': {
+          title: 'Missing me? 🥺💗',
+          paragraphs: [
+            'Meri pyaari Bubuu, agar tum abhi mujhe miss kar rahi ho toh aankhein band karke bas ek lambi saans lo. Main physical distance mein chahe jitna bhi door hoon, dil se bilkul tumhare paas baitha hoon.',
+            'Mujhe pata hai kabhi-kabhi achanak se yaad aa jaati hai aur sab kuch thoda quiet lagne lagta hai. Jab bhi aisa lage, bas yeh yaad rakhna ki is waqt kahin na kahin main bhi tumhare baare mein hi soch raha hoon.',
+            'Thoda sa wait aur, phir wahi lambi wali jhappi aur bina rukhe dher saari baatein. Tab tak ke liye yeh chhota sa note apne paas rakh lo, Bhonduu.'
+          ]
+        },
+        'overthinking': {
+          title: 'Overthinking ho rahi hai? 🧸',
+          paragraphs: [
+            'Hey Bubuu, pehle toh apna phone thoda neeche rakh ke paani piyo aur shoulders relax karo. Tumhara dimaag abhi bina wajah hazaar stories bana raha hai jo sach nahi hain.',
+            'Har cheez ka solution aaj raat ko hi nahi nikalna hota. Kuch baatein waqt par chhod dena theek hota hai, aur tum bilkul akeli nahi ho in sab ke beech.',
+            'Main yahin hoon tumhari har uljhan sunne ke liye, bina kisi judgement ke. Ek deep breath lo—sab theek ho jayega, main hoon na.'
+          ]
+        },
+        'angry': {
+          title: 'Gussa aa raha hai? 😭',
+          paragraphs: [
+            'Accha baba, sorry! Pehle toh muh phulana band karo, kyunki gusse mein bhi tum bhonduu hi lagti ho. Agar meri kisi baat se bura laga hai toh dil se maafi maangta hoon.',
+            'Tumhe haq hai mujhpe gussa hone ka, par apna mood zyada der kharab mat rakho na. Tumhari chhoti si muskaan wapas aane ke liye main kuch bhi sunne ko ready hoon.',
+            'Chalo ab ek warm si chai ya apni favourite cheez khao, aur jab thoda sa gussa kam ho jaye toh mujhe ek message kar dena. Hamesha tumhari side hoon.'
+          ]
+        },
+        'bored': {
+          title: 'Bore ho rahi hu? 🤭',
+          paragraphs: [
+            'Lagta hai meri Bubuu ke paas aaj karne ko kuch exciting nahi hai! Chalo ek kaam karo—apne gallery se humari sabse funny photo dhundho aur usko dekh kar thoda hass lo.',
+            'Ya phir apni favourite playlist chalao, thoda sa room mein dance karo, aur mujhe ek random voice note bhej do ki aaj tumne kya-kya kiya.',
+            'Aur agar phir bhi bore ho rahi ho toh yaad rakho ki tumhara personal entertainer bas ek call door hai. Jaldi aata hoon tumhara dimaag khane!'
+          ]
+        },
+        'sad': {
+          title: 'Need a Hug / Sad feel ho raha hai 🫂',
+          paragraphs: [
+            'Aaja meri jaan, ekdum tight wali virtual jhappi le lo. Pata hai kabhi-kabhi bina kisi bade reason ke bhi dil bhaari lagta hai, aur woh bilkul okay hai.',
+            'Tumhe har waqt strong banne ki zaroorat nahi hai. Mere saamne tum jitna chaho ro sakti ho, chup reh sakti ho, ya sirf apna sar rakh kar aaram kar sakti ho.',
+            'Yeh heavy phase bhi guzar jayega, aur jab tak nahi guzarta, mera haath tumhare haath mein hai. Tum bahut pyaari ho aur bahut zyada loved ho.'
+          ]
+        },
+        'latenight': {
+          title: 'Late Night Thoughts 🌙',
+          paragraphs: [
+            'Raat ke is quiet waqt mein jab sab so jaate hain, dimaag aksar purani yaadon aur aage ke khwabon ke beech ghoomne lagta hai. Agar neend nahi aa rahi toh bas aaram se let jao.',
+            'Chaand ko dekh kar bas itna yaad rakhna ki hum dono ek hi aasman ke neeche hain, aur kal ki subah phir se ek nayi warmth lekar aayegi.',
+            'Ab zyada mat socho, aankhein band karo aur sukoon se so jao. Sapno mein milte hain, meri pyaari Bhonduu Bachaa.'
+          ]
+        },
+        'emergency': {
+          title: 'Emergency Hug 🫂',
+          paragraphs: [
+            'EMERGENCY PROTOCOL ACTIVATED: Ekdum se sab kaam chhodo aur yeh samjho ki maine tumhe abhi apni baahon mein ekdum kas ke pakad rakha hai!',
+            'Chahe stress ho, thakan ho, ya bas achanak se rona aa raha ho—tumhe abhi is moment mein sirf warmth aur comfort chahiye, aur woh poori tarah tumhare liye yahin hai.',
+            'Jab bhi ready ho, mujhe ek text ya call kar dena. Tab tak apni aankhein band karo aur feel karo ki sab bilkul safe hai. I am always right here.'
+          ]
+        }
+      };
+
+      var dialog = document.getElementById('letter-dialog');
+      var titleEl = document.getElementById('letter-title');
+      var bodyEl = document.getElementById('letter-body');
+      var closeBtn = document.getElementById('letter-close');
+
+      document.querySelectorAll('[data-note-key]').forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          var key = trigger.getAttribute('data-note-key');
+          var note = notes[key];
+          if (!note) return;
+          titleEl.textContent = note.title;
+          bodyEl.innerHTML = '';
+          note.paragraphs.forEach(function (text) {
+            var p = document.createElement('p');
+            p.className = 'font-handwritten text-handwritten-md text-warm-brown text-pretty';
+            p.setAttribute('data-design-text-token', 'handwritten-md');
+            p.textContent = text;
+            bodyEl.appendChild(p);
+          });
+          dialog.showModal();
+        });
+      });
+
+      closeBtn.addEventListener('click', function () {
+        dialog.close();
+      });
+    })();
+  </script>
+
+
+</body></html>

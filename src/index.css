@@ -1,0 +1,580 @@
+@import "tailwindcss";
+
+@theme {
+  --color-warm-cream: #FDFBF7;
+  --color-warm-beige: #F5EBE0;
+  --color-blush-pink: #F6D6D6;
+  --color-terracotta-rose: #D4A39D;
+  --color-warm-brown: #4A3B32;
+  --color-warm-brown-muted: #6C5B51;
+  --color-rose-hover: #C28E88;
+  --color-rose-tint: #FFEDEA;
+  --color-beige-border: #EBE1D6;
+  --color-blush-border: #DEBFBF;
+
+  --font-display: "Quicksand", ui-rounded, sans-serif;
+  --font-headline: "Quicksand", ui-rounded, sans-serif;
+  --font-body: "Quicksand", ui-rounded, sans-serif;
+  --font-label: "Quicksand", ui-rounded, sans-serif;
+  --font-handwritten: "Caveat", cursive, sans-serif;
+
+  --radius-card: 24px;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #FDFBF7;
+    color: #4A3B32;
+    font-family: "Quicksand", ui-rounded, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-y: none;
+    overflow-x: hidden;
+  }
+
+  button,
+  a {
+    touch-action: manipulation;
+    -webkit-user-select: none;
+    user-select: none;
+  }
+
+  ::selection {
+    background-color: #F6D6D6;
+    color: #4A3B32;
+  }
+}
+
+.pt-safe {
+  padding-top: max(0.75rem, env(safe-area-inset-top));
+}
+
+.pb-safe {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+@keyframes screen-enter {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes modal-enter {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes backdrop-enter {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes heart-pop {
+  0% {
+    transform: scale(0.8);
+  }
+  55% {
+    transform: scale(1.18);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes float-up {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0) scale(0.65);
+  }
+  20% {
+    opacity: 0.95;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--drift-x, 0px), -140px, 0) scale(1.15);
+  }
+}
+
+@keyframes gentle-wiggle {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(-7deg);
+  }
+  65% {
+    transform: rotate(6deg);
+  }
+}
+
+.animate-screen-enter {
+  animation: screen-enter 280ms cubic-bezier(0.2, 0, 0, 1) both;
+}
+
+.animate-modal-enter {
+  animation: modal-enter 260ms cubic-bezier(0.2, 0, 0, 1) both;
+}
+
+.animate-backdrop-enter {
+  animation: backdrop-enter 200ms ease-out both;
+}
+
+.animate-heart-pop {
+  animation: heart-pop 220ms cubic-bezier(0.2, 0, 0, 1) both;
+}
+
+.animate-float-up {
+  animation: float-up 1400ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes para-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes sticker-breathe {
+  0%,
+  100% {
+    transform: scale(1) translateY(0);
+  }
+  50% {
+    transform: scale(1.045) translateY(-2px);
+  }
+}
+
+@keyframes sticker-sway {
+  0%,
+  100% {
+    transform: rotate(-2.5deg);
+  }
+  50% {
+    transform: rotate(2.5deg);
+  }
+}
+
+@keyframes sticker-pout {
+  0%,
+  100% {
+    transform: translateX(0) rotate(0deg);
+  }
+  20% {
+    transform: translateX(-2px) rotate(-3deg);
+  }
+  40% {
+    transform: translateX(2px) rotate(3deg);
+  }
+  60% {
+    transform: translateX(-1.5px) rotate(-2deg);
+  }
+  80% {
+    transform: translateX(1.5px) rotate(2deg);
+  }
+}
+
+@keyframes sticker-dance {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-3deg);
+  }
+  25% {
+    transform: translateY(-4px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(0) rotate(3deg);
+  }
+  75% {
+    transform: translateY(-4px) rotate(0deg);
+  }
+}
+
+@keyframes sticker-hug {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  45% {
+    transform: scale(1.055);
+  }
+  65% {
+    transform: scale(0.985);
+  }
+}
+
+@keyframes sticker-float {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-1deg);
+  }
+  50% {
+    transform: translateY(-5px) rotate(1.5deg);
+  }
+}
+
+.animate-sticker-breathe {
+  animation: sticker-breathe 2.6s ease-in-out infinite;
+}
+
+.animate-sticker-sway {
+  animation: sticker-sway 3.2s ease-in-out infinite;
+  transform-origin: center bottom;
+}
+
+.animate-sticker-pout {
+  animation: sticker-pout 2.2s ease-in-out infinite;
+}
+
+.animate-sticker-dance {
+  animation: sticker-dance 1.7s ease-in-out infinite;
+  transform-origin: center bottom;
+}
+
+.animate-sticker-hug {
+  animation: sticker-hug 2.4s ease-in-out infinite;
+}
+
+.animate-sticker-float {
+  animation: sticker-float 3.4s ease-in-out infinite;
+}
+
+@keyframes particle-drift {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 108vh, 0) rotate(0deg) scale(0.8);
+  }
+  12% {
+    opacity: var(--p-opacity, 0.55);
+  }
+  50% {
+    transform: translate3d(var(--p-sway, 18px), 52vh, 0) rotate(12deg) scale(1);
+  }
+  88% {
+    opacity: var(--p-opacity, 0.55);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(calc(var(--p-sway, 18px) * -0.6), -12vh, 0) rotate(-10deg) scale(0.85);
+  }
+}
+
+.animate-particle-drift {
+  animation: particle-drift var(--p-duration, 16s) linear var(--p-delay, 0s) infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes soft-bob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes peek-bob {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-3px) rotate(2.5deg);
+  }
+}
+
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(0.85) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.18) rotate(12deg);
+  }
+}
+
+@keyframes card-enter {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes hug-btn-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    box-shadow: 0 2px 6px rgba(74, 59, 50, 0.08);
+  }
+  50% {
+    transform: scale(1.018);
+    box-shadow: 0 6px 16px rgba(212, 163, 157, 0.35);
+  }
+}
+
+@keyframes ribbon-pop {
+  0% {
+    transform: scale(0.94);
+  }
+  60% {
+    transform: scale(1.06);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.animate-soft-bob {
+  animation: soft-bob 3.2s ease-in-out infinite;
+}
+
+.animate-peek-bob {
+  animation: peek-bob 3.6s ease-in-out infinite;
+  transform-origin: center bottom;
+}
+
+.animate-twinkle {
+  animation: twinkle 2.4s ease-in-out infinite;
+}
+
+.animate-card-enter {
+  animation: card-enter 380ms cubic-bezier(0.2, 0, 0, 1) both;
+}
+
+.animate-hug-btn-pulse {
+  animation: hug-btn-pulse 2.8s ease-in-out infinite;
+}
+
+.animate-ribbon-pop {
+  animation: ribbon-pop 280ms cubic-bezier(0.2, 0, 0, 1) both;
+}
+
+@keyframes paperclip-sway {
+  0%,
+  100% {
+    transform: rotate(-12deg);
+  }
+  50% {
+    transform: rotate(-6deg);
+  }
+}
+
+@keyframes tap-heart {
+  0% {
+    opacity: 0;
+    transform: translate3d(-50%, -50%, 0) scale(0.45);
+  }
+  20% {
+    opacity: 0.95;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(calc(-50% + var(--th-x, 0px)), calc(-50% - var(--th-y, 58px)), 0)
+      rotate(var(--th-rot, 12deg)) scale(1.1);
+  }
+}
+
+@keyframes unlock-burst {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 0, 0) scale(0.5);
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--ub-x, 0px), var(--ub-y, -60px), 0) rotate(var(--ub-rot, 15deg))
+      scale(1.15);
+  }
+}
+
+@keyframes shimmer-sweep {
+  0% {
+    transform: translateX(-140%) skewX(-18deg);
+  }
+  45%,
+  100% {
+    transform: translateX(260%) skewX(-18deg);
+  }
+}
+
+.animate-paperclip-sway {
+  animation: paperclip-sway 4s ease-in-out infinite;
+  transform-origin: top center;
+}
+
+.animate-tap-heart {
+  animation: tap-heart 880ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-unlock-burst {
+  animation: unlock-burst 750ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.btn-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-shimmer::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(253, 251, 247, 0.38),
+    transparent
+  );
+  animation: shimmer-sweep 3.8s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes loader-heart {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  18% {
+    transform: scale(1.16);
+  }
+  32% {
+    transform: scale(0.96);
+  }
+  46% {
+    transform: scale(1.1);
+  }
+}
+
+@keyframes loader-fill {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-7px);
+  }
+  40% {
+    transform: translateX(7px);
+  }
+  60% {
+    transform: translateX(-5px);
+  }
+  80% {
+    transform: translateX(5px);
+  }
+}
+
+.animate-shake {
+  animation: shake 380ms cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+}
+
+.animate-loader-heart {
+  animation: loader-heart 1.4s ease-in-out infinite;
+}
+
+.animate-loader-fill {
+  transform-origin: left center;
+  animation: loader-fill 2.2s cubic-bezier(0.25, 0.8, 0.25, 1) forwards;
+}
+
+.animate-gentle-wiggle {
+  animation: gentle-wiggle 420ms ease-in-out both;
+}
+
+.animate-para-enter {
+  animation: para-enter 260ms cubic-bezier(0.2, 0, 0, 1) both;
+}
+
+/* Soft, cozy scrollbar inside paper-note modal */
+.note-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.note-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.note-scroll::-webkit-scrollbar-thumb {
+  background-color: #DEBFBF;
+  border-radius: 9999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-screen-enter,
+  .animate-modal-enter,
+  .animate-backdrop-enter,
+  .animate-heart-pop,
+  .animate-float-up,
+  .animate-gentle-wiggle,
+  .animate-para-enter,
+  .animate-sticker-breathe,
+  .animate-sticker-sway,
+  .animate-sticker-pout,
+  .animate-sticker-dance,
+  .animate-sticker-hug,
+  .animate-sticker-float,
+  .animate-particle-drift,
+  .animate-soft-bob,
+  .animate-peek-bob,
+  .animate-twinkle,
+  .animate-card-enter,
+  .animate-hug-btn-pulse,
+  .animate-ribbon-pop,
+  .animate-paperclip-sway,
+  .animate-tap-heart,
+  .animate-unlock-burst,
+  .animate-loader-heart,
+  .animate-loader-fill,
+  .animate-shake,
+  .btn-shimmer::after {
+    animation: none !important;
+  }
+  .animate-loader-fill {
+    transform: scaleX(1);
+  }
+  .animate-particle-drift,
+  .animate-tap-heart,
+  .btn-shimmer::after {
+    display: none;
+  }
+}
